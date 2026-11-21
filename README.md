@@ -7,13 +7,13 @@
 [![AI Agent Compatible](https://img.shields.io/badge/AI%20Agent-Antigravity%20%7C%20Claude-purple.svg)](SKILL.md)
 [![Workflow](https://img.shields.io/badge/pipeline-8--Step%20Production-green.svg)](#-八步工业级角色生产管线)
 [![Style Library](https://img.shields.io/badge/styles-87%20Tested%20Styles-orange.svg)](references/style-library.md)
-[![Agensi Store](https://img.shields.io/badge/Agensi%20Store-$6.99%20Verified-blue.svg)](https://www.agensi.io/skills/character-creation-studio)
+[![Agensi Deal](https://img.shields.io/badge/7--Day%20Deal-$5.00%20(-28%25)-e11d48.svg)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)
+[![4-in-1 Bundle](https://img.shields.io/badge/4--in--1%20Bundle-$9.99%20(Save%2041%25)-10b981.svg)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)
 [![Stars](https://img.shields.io/github/stars/287523023qq-hue/character-creation-studio?style=social)](https://github.com/287523023qq-hue/character-creation-studio)
 
-> ⭐️ **喜欢本角色创作工坊？请在右上角点亮 Star ⭐️ 支持我们持续迭代！**  
-> 🎮 **全新旗舰上线**：[Game Universe Studio 游戏宇宙全栈管线 ($1.00 首发特惠 & 在线试玩 gaoyaguo.eu.cc)](https://www.agensi.io/skills/game-universe-studio)  
-> 🚀 **Agensi 官方已上架验证版**：[立即在 Agensi 购买 ($6.99)](https://www.agensi.io/skills/character-creation-studio)  
-> 🌐 **全套技能演示主页**：[https://287523023qq-hue.github.io/ai-cinematic-skills/](https://287523023qq-hue.github.io/ai-cinematic-skills/)
+> 🔥 **【7 天限时促销 -28%】本技能限时仅 `$5.00`（原价 `$6.99`）**：[立即抢购 →](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)  
+> 🎁 **【超值推荐】4 合 1 官方旗舰套餐仅 `$9.99`（立省 41%，打包带走全部 4 大技能）**：[AI Game & Visual Asset Studio Suite →](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)  
+> 🌐 **全套技能在线演示主页**：[https://287523023qq-hue.github.io/ai-cinematic-skills/](https://287523023qq-hue.github.io/ai-cinematic-skills/)
 
 <div align="center">
   <a href="https://github.com/287523023qq-hue/character-creation-studio">
