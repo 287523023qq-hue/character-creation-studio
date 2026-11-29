@@ -1,7 +1,7 @@
 # 🎭 Character Creation Studio — 8-Step AI Character Consistency Pipeline
 
-[![Agensi Deal](https://img.shields.io/badge/Agensi_Deal-%245.00_(28%25_OFF)-EF4444?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)
-[![4-in-1 Bundle](https://img.shields.io/badge/4--Skill_Studio_Bundle-%249.99_(Save_41%25)-F59E0B?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)
+[![Agensi Live](https://img.shields.io/badge/Agensi_Live-%245.00-EF4444?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)
+[![4-in-1 Bundle](https://img.shields.io/badge/4--Skill_Studio_Bundle-%249.99_(Save_33%25)-F59E0B?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)
 [![Free QuickCheck](https://img.shields.io/badge/Free_Pre--Flight_Linter-Camera_QuickCheck-10B981?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_character)
 [![Live Demo](https://img.shields.io/badge/Interactive_Demo-Live_QuickCheck-7C3AED?style=for-the-badge)](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)
 [![License: MIT](https://img.shields.io/badge/License-MIT-zinc?style=for-the-badge)](LICENSE)
@@ -32,16 +32,16 @@
 
 ---
 
-## ⚡ Quick Start — Free Linter, `-28%` Deal, or `$9.99` Suite
+## ⚡ Quick Start — Free Linter, `$5.00` Skill, or `$9.99` Suite
 
 1. **Pre-Flight Your Camera Shots Free (< 5ms)**:
    - Grab the free **[`Camera Prompt QuickCheck`](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_character)** or test prompts live at **[Live QuickCheck Demo](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)**.
-2. **Install Character Creation Studio (`$5.00` Limited Deal — 28% Off `$6.99`)**:
-   - Install in one click from **[Agensi (`$5.00` Deal)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)**, or clone directly into your Agent skills folder:
+2. **Install Character Creation Studio (`$5.00` on Agensi)**:
+   - Install in one click from **[Agensi (`$5.00`)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)**, or clone directly into your Agent skills folder:
    ```bash
    git clone https://github.com/287523023qq-hue/character-creation-studio.git ~/.claude/skills/character-creation-studio
    ```
-3. **Unlock All 4 Studio Skills for `$9.99` (Save 41% / `$6.98` off)**:
+3. **Unlock All 4 Studio Skills for `$9.99` (Save 33% / `$4.99` off `$14.98`)**:
    - **[AI Game & Visual Asset Studio Suite](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)** bundles `Character Creation Studio` + `Cinematic Shot Prompting` + `Nano Banana Video Visuals` + `Game Universe Studio`.
 
 ---
@@ -67,13 +67,13 @@
 [![AI Agent Compatible](https://img.shields.io/badge/AI%20Agent-Antigravity%20%7C%20Claude-purple.svg)](SKILL.md)
 [![Workflow](https://img.shields.io/badge/pipeline-8--Step%20Production-green.svg)](#-八步工业级角色生产管线)
 [![Style Library](https://img.shields.io/badge/styles-87%20Tested%20Styles-orange.svg)](references/style-library.md)
-[![Agensi Deal](https://img.shields.io/badge/7--Day%20Deal-$5.00%20(-28%25)-e11d48.svg)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)
-[![4-in-1 Bundle](https://img.shields.io/badge/4--in--1%20Bundle-$9.99%20(Save%2041%25)-10b981.svg)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)
+[![Agensi Live](https://img.shields.io/badge/Agensi_Live-$5.00-e11d48.svg)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)
+[![4-in-1 Bundle](https://img.shields.io/badge/4--in--1%20Bundle-$9.99%20(Save%2033%25)-10b981.svg)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)
 [![Stars](https://img.shields.io/github/stars/287523023qq-hue/character-creation-studio?style=social)](https://github.com/287523023qq-hue/character-creation-studio)
 
-> 🔥 **【7 天限时促销 -28%】本技能限时仅 `$5.00`（原价 `$6.99`）**：[立即抢购 →](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)  
-> 🎁 **【超值推荐】4 合 1 官方旗舰套餐仅 `$9.99`（立省 41%，打包带走全部 4 大技能）**：[AI Game & Visual Asset Studio Suite →](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)  
-> 🌐 **全套技能在线演示主页**：[https://287523023qq-hue.github.io/ai-cinematic-skills/](https://287523023qq-hue.github.io/ai-cinematic-skills/)
+> 🔥 **【官方单品价】本技能现价 `$5.00`**：[立即前往 Agensi 商店 →](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_character)  
+> 🎁 **【超值推荐】4 合 1 官方旗舰套餐仅 `$9.99`（单品原总价 `$14.98`，立省 `$4.99` / `33%`）**：[AI Game & Visual Asset Studio Suite →](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_character)  
+> 🌐 **全套技能在线试跑与演示主页**：[https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)
 
 <div align="center">
   <a href="https://github.com/287523023qq-hue/character-creation-studio">
